@@ -7,6 +7,7 @@ author_profile: true
 
 * **2027**  
 	1. Program Committee, [ISEC 2027](https://conf.researchr.org/committee/isec-2027/isec-2027-research-papers-program-committee-)
+	2. Program Committee, [ISORC 2027](https://isorc-conference.org/organization/)	
 * **2026**  
 	1. Workshop Co-Chair, [HiPC 2026](https://hipc.org/organizing-committee/)
 	2. Workshop Committee Member, [AI on HPC at ISC High Performance 2026](https://isc-hpc.com/)
