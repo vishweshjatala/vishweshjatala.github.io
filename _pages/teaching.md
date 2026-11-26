@@ -7,6 +7,7 @@ author_profile: true
 
 * CS516: Parallelization Of Programs 
 * CSL302: Compiler Design
+* CSL100/MAL400/IC100: Introduction to Programming
 * CS519: High Performance Computer Architecture 
 * CS251: Introduction to Language Processing 
 * CSL100/MAL400: Introduction to Programming  
