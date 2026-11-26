@@ -15,6 +15,10 @@ author_profile: true
 * Vanshika Srivastava 
 * Sanoop TV 
 * Kushal Khachane 
+* Kallepalli Chaitanya
+* Deepajyoti Chakraborty
+* Garv Agarwal
+* Satyam Das
 * Rupam Roy 
 * Gobardhan Meher 
 * Aniket Mittal 
